@@ -51,19 +51,14 @@ TODO: update Codacy grade link below - it's a hash so cannot be predicted to rep
 [![SonarCloud](https://github.com/HariSekhon/Anonymize/actions/workflows/sonarcloud.yaml/badge.svg)](https://github.com/HariSekhon/Anonymize/actions/workflows/sonarcloud.yaml)
 [![Trivy](https://github.com/HariSekhon/Anonymize/actions/workflows/trivy.yaml/badge.svg)](https://github.com/HariSekhon/Anonymize/actions/workflows/trivy.yaml)
 
-## PUT CONTENT HERE
+## Anonymize
 
-### Customize Repo in 1 Command
+Faster portable optimized rewrite in Rust of programs I wrote years ago, first in Perl and then in Python.
 
-Run this script to replace the repo name and workflow URL references across the configurations for CI/CD and
-other variety of files in this repo:
+A good anonymizer is a really important tool in my toolbox because I used it so many times when sharing logs and debug outputs with vendors.
 
-```shell
-git submodule update --init
-./customize.sh <new_repo_name>
-```
-
-Then delete the script and edit this README.
+Now that everybody wants to use [AI](https://github.com/HariSekhon/Knowledge-Base/blob/main/ai.md), you can end up
+pasting a debug or shell environment that exposes your API Keys to Cloud AI vendors if you don't run it through this.
 
 **Ensure to update Codacy Grade link manually after adding this repo to Codacy since the link is a hash and therefore cannot be predicted for replacement by `./customize.sh`**
 
