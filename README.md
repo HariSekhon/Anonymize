@@ -130,7 +130,7 @@ Does nothing:
 ### Templates
 
 [![Templates](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Templates&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Templates)
-[![Anonymize](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Anonymize&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Anonymize)
+[![Template-repo](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Template-repo&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Template-repo)
 
 ### Desktop
 
